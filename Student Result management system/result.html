@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Student Result Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+
+
+    <header>
+        <h1>Student Result Management System</h1>
+    </header>
+
+    <main class="container">
+        <section class="input-section card">
+		
+		
+		<center>
+		
+<h3></h3>
+<img src="logo.jpg" alt="myimage">
+</center>
+
+		
+		
+            <h2>Add Student Results</h2>
+            <form id="resultForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="studentName">Student Name:</label>
+                        <input type="text" id="studentName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rollNo">Roll Number:</label>
+                        <input type="text" id="rollNo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="toaMarks">ToA Marks:</label>
+                        <input type="number" id="toaMarks" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="seMarks">SE Marks:</label>
+                        <input type="number" id="seMarks" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="weMarks">WE Marks:</label>
+                        <input type="number" id="weMarks" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ppMarks">PP Marks:</label>
+                        <input type="number" id="ppMarks" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tplMarks">TPL Marks:</label>
+                        <input type="number" id="tplMarks" min="0" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="osMarks">OS Marks:</label>
+                        <input type="number" id="osMarks" min="0" max="100" required>
+                    </div>
+                </div>
+               <center> <button type="submit" class="btn btn-primary add-btn">Add Result</button></center>
+				
+				
+            </form>
+
+
+        <section class="results-section card">
+            <h2>Student Results</h2>
+            <div class="search-box-container">
+                <input type="text" id="searchInput" placeholder="Search by Roll Number or Name...">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="table-responsive">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Name</th>
+                            <th>ToA</th>
+                            <th>SE</th>
+                            <th>WE</th>
+                            <th>PP</th>
+                            <th>TPL</th>
+                            <th>OS</th>
+                            <th>Total Marks</th>
+                            <th>Average</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Student data will be inserted here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 QUEST Students Result Management. All rights reserved.</p>
+    </footer>
+ <script src="script.js"></script>
+
+</body>
+
+</html>
