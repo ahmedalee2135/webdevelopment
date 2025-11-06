@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Page</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+    }
+
+    .header-section {
+        background: #ffb100;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .header-section img {
+        width: 150px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 8px;
+        transition: transform .3s;
+    }
+
+    .header-section img:nth-child(odd) {
+        transform: translateY(-15px);
+    }
+    .header-section img:nth-child(even) {
+        transform: translateY(15px);
+    }
+
+    .header-section img:hover {
+        transform: translateY(-25px) scale(1.03);
+    }
+
+    .content-section {
+        background: #083f88;
+		height:250px;
+        padding: 40px 0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        background: #fff;
+        width: 160px;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .card .icon {
+        background: #ffb100;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: #fff;
+    }
+
+    .card h3 {
+        font-size: 16px;
+        margin-top: 10px;
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    .card p {
+        font-size: 13px;
+        color: #555;
+        margin: 5px 0;
+    }
+
+    /* MORE arrow styling */
+    .more-link {
+        color:#083f88; 
+        font-weight:bold; 
+        cursor:pointer; 
+        margin-top:8px;
+        display: inline-block;
+    }
+</style>
+</head>
+<body>
+
+<!-- Student Images -->
+<div class="header-section">
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=600" alt="">
+    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600" alt="">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="">
+    <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?w=600" alt="">
+</div>
+
+<!-- Info Boxes -->
+<div class="content-section">
+
+    <div class="card">
+        <div class="icon">📖</div>
+        <h3>HOW WE TEACH</h3>
+        <p>Best learning methods for students</p>
+        <span class="more-link">MORE →</span>
+    </div>
+    
+    <div class="card">
+        <div class="icon">✅</div>
+        <h3>RESULT</h3>
+        <p>Student results & performance</p>
+        <span class="more-link">MORE →</span>
+    </div>
+
+    <div class="card">
+        <div class="icon">🎓</div>
+        <h3>TOP COURSES</h3>
+        <p>Best trending courses</p>
+        <span class="more-link">MORE →</span>
+    </div>
+
+    <div class="card">
+        <div class="icon">☎️</div>
+        <h3>SUPPORT</h3>
+        <p>24/7 learning support</p>
+        <span class="more-link">MORE →</span>
+    </div>
+
+</div>
+
+</body>
+</html>
